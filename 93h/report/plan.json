@@ -1,68 +1,20 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "today": [
   {
-   "vendor": "毅文(粗工)",
-   "work": "各層廢水桶回收以高壓水槍清洗(1人,公司)",
-   "source": "TG轉送-Ling HuaWu(12/13工作日誌#5明日派工)",
-   "actual": "⚠️有到1人,但做別的",
-   "note": "12/14出工數#6回報實際施作1F地坪防水排除以利防水施作(與預排各層廢水桶回收清洗不同工項)",
-   "site_confirmed": true
-  },
-  {
-   "vendor": "廚具工程(廠商未載)",
-   "work": "廚具安裝(5人)",
-   "source": "TG轉送-Ling HuaWu(12/14出工數#1)",
-   "actual": "有,5人",
+   "vendor": "工地(放樣,廠商未載)",
+   "work": "B2F外側停車格放樣",
+   "source": "12/2會議柏銘工作報告2.施工排程表",
+   "actual": "",
    "note": "",
-   "site_confirmed": true
-  },
-  {
-   "vendor": "鴻成(水電)",
-   "work": "衛浴安裝(5人)",
-   "source": "TG轉送-Ling HuaWu(12/14出工數#2)",
-   "actual": "有,5人",
-   "note": "",
-   "site_confirmed": true
-  },
-  {
-   "vendor": "佶興南(木門)",
-   "work": "門片安裝(1人)",
-   "source": "TG轉送-Ling HuaWu(12/14出工數#3)",
-   "actual": "有,1人",
-   "note": "",
-   "site_confirmed": true
-  },
-  {
-   "vendor": "柯(油漆)",
-   "work": "甲乙梯油漆重作(2人)",
-   "source": "TG轉送-Ling HuaWu(12/14出工數#4)",
-   "actual": "有,2人",
-   "note": "",
-   "site_confirmed": true
-  },
-  {
-   "vendor": "防水工程(廠商未載)",
-   "work": "1F地坪防水(4人)",
-   "source": "TG轉送-Ling HuaWu(12/14出工數#5)",
-   "actual": "有,4人",
-   "note": "廠商別不明,依規則不發問;呼應12/13工作日誌#3回覆明天(12/14)繼續進場施作",
-   "site_confirmed": true
-  },
-  {
-   "vendor": "新美(鐵件/扶手)",
-   "work": "A1.A2冷氣架欄杆門安裝(2人)",
-   "source": "TG轉送-Ling HuaWu(12/14出工數#7)",
-   "actual": "有,2人",
-   "note": "未能對應新美鐵件既有追蹤項,列此備查",
-   "site_confirmed": true
+   "site_confirmed": false
   }
  ],
  "remind": [
   {
    "date": "2026-12-15",
    "roc": "115/12/15",
-   "days_left": 1,
+   "days_left": 0,
    "kind": "里程碑",
    "who": "",
    "what": "無障礙、使管處看現場",
@@ -72,7 +24,7 @@
   {
    "date": "2026-12-15",
    "roc": "115/12/15",
-   "days_left": 1,
+   "days_left": 0,
    "kind": "出工(工地未確認)",
    "who": "工地(放樣,廠商未載)",
    "what": "B2F外側停車格放樣",
@@ -82,7 +34,7 @@
   {
    "date": "2026-12-15",
    "roc": "115/12/15",
-   "days_left": 1,
+   "days_left": 0,
    "kind": "工項期限",
    "who": "待丈量",
    "what": "1F水池墩",
@@ -92,7 +44,7 @@
   {
    "date": "2026-12-15",
    "roc": "115/12/15",
-   "days_left": 1,
+   "days_left": 0,
    "kind": "工項期限",
    "who": "待丈量",
    "what": "1F花台蓋板",
@@ -102,7 +54,7 @@
   {
    "date": "2026-12-15",
    "roc": "115/12/15",
-   "days_left": 1,
+   "days_left": 0,
    "kind": "工項期限",
    "who": "待丈量/B1F",
    "what": "車道截水溝*2",
@@ -112,7 +64,7 @@
   {
    "date": "2026-12-15",
    "roc": "115/12/15",
-   "days_left": 1,
+   "days_left": 0,
    "kind": "工項期限",
    "who": "建管科(附款#38)",
    "what": "無障礙勘檢申請",
@@ -122,7 +74,7 @@
   {
    "date": "2026-12-16",
    "roc": "115/12/16",
-   "days_left": 2,
+   "days_left": 1,
    "kind": "出工(工地未確認)",
    "who": "油漆柯",
    "what": "B2F停車格劃線,12/16-12/17",
@@ -132,54 +84,6 @@
  ],
  "rule": "today=工地已確認今日應到(收到早報即比對)；remind=預排未確認,工班/工項/行政提前3天、里程碑提前7天提醒",
  "days": [
-  {
-   "date": "2026-12-14",
-   "roc": "115/12/14",
-   "items": [
-    {
-     "vendor": "毅文(粗工)",
-     "work": "各層廢水桶回收以高壓水槍清洗(1人,公司)",
-     "source": "TG轉送-Ling HuaWu(12/13工作日誌#5明日派工)",
-     "note": "12/14出工數#6回報實際施作1F地坪防水排除以利防水施作(與預排各層廢水桶回收清洗不同工項)"
-    },
-    {
-     "vendor": "廚具工程(廠商未載)",
-     "work": "廚具安裝(5人)",
-     "source": "TG轉送-Ling HuaWu(12/14出工數#1)",
-     "note": ""
-    },
-    {
-     "vendor": "鴻成(水電)",
-     "work": "衛浴安裝(5人)",
-     "source": "TG轉送-Ling HuaWu(12/14出工數#2)",
-     "note": ""
-    },
-    {
-     "vendor": "佶興南(木門)",
-     "work": "門片安裝(1人)",
-     "source": "TG轉送-Ling HuaWu(12/14出工數#3)",
-     "note": ""
-    },
-    {
-     "vendor": "柯(油漆)",
-     "work": "甲乙梯油漆重作(2人)",
-     "source": "TG轉送-Ling HuaWu(12/14出工數#4)",
-     "note": ""
-    },
-    {
-     "vendor": "防水工程(廠商未載)",
-     "work": "1F地坪防水(4人)",
-     "source": "TG轉送-Ling HuaWu(12/14出工數#5)",
-     "note": "廠商別不明,依規則不發問;呼應12/13工作日誌#3回覆明天(12/14)繼續進場施作"
-    },
-    {
-     "vendor": "新美(鐵件/扶手)",
-     "work": "A1.A2冷氣架欄杆門安裝(2人)",
-     "source": "TG轉送-Ling HuaWu(12/14出工數#7)",
-     "note": "未能對應新美鐵件既有追蹤項,列此備查"
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "roc": "115/12/15",
