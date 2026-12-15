@@ -8,6 +8,54 @@
    "actual": "",
    "note": "",
    "site_confirmed": false
+  },
+  {
+   "vendor": "廚具工程(廠商未載)",
+   "work": "廚具安裝(5人)",
+   "source": "TG轉送-Ling HuaWu(12/15出工數#1)",
+   "actual": "有,5人",
+   "note": "",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "鴻成(水電)",
+   "work": "衛浴安裝(5人)",
+   "source": "TG轉送-Ling HuaWu(12/15出工數#2)",
+   "actual": "有,5人",
+   "note": "",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "佶興南(木門)",
+   "work": "門片安裝(1人)",
+   "source": "TG轉送-Ling HuaWu(12/15出工數#3)",
+   "actual": "有,1人",
+   "note": "",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "柯(油漆)",
+   "work": "甲乙梯油漆重作(2人)",
+   "source": "TG轉送-Ling HuaWu(12/15出工數#4)",
+   "actual": "有,2人",
+   "note": "",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "防水工程(廠商未載)",
+   "work": "1F地坪防水保護(4人)",
+   "source": "TG轉送-Ling HuaWu(12/15出工數#5)",
+   "actual": "有,4人",
+   "note": "廠商別不明,依規則不發問",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "毅文(粗工)",
+   "work": "1F地坪防水備料、垃圾打包整理(1人,公司)",
+   "source": "TG轉送-Ling HuaWu(12/15出工數#6)",
+   "actual": "有,1人(毅文/公司)",
+   "note": "12/14工作日誌#13回覆明日派工預告,與今日出工一致",
+   "site_confirmed": true
   }
  ],
  "remind": [
@@ -93,6 +141,42 @@
      "work": "B2F外側停車格放樣",
      "source": "12/2會議柏銘工作報告2.施工排程表",
      "note": ""
+    },
+    {
+     "vendor": "廚具工程(廠商未載)",
+     "work": "廚具安裝(5人)",
+     "source": "TG轉送-Ling HuaWu(12/15出工數#1)",
+     "note": ""
+    },
+    {
+     "vendor": "鴻成(水電)",
+     "work": "衛浴安裝(5人)",
+     "source": "TG轉送-Ling HuaWu(12/15出工數#2)",
+     "note": ""
+    },
+    {
+     "vendor": "佶興南(木門)",
+     "work": "門片安裝(1人)",
+     "source": "TG轉送-Ling HuaWu(12/15出工數#3)",
+     "note": ""
+    },
+    {
+     "vendor": "柯(油漆)",
+     "work": "甲乙梯油漆重作(2人)",
+     "source": "TG轉送-Ling HuaWu(12/15出工數#4)",
+     "note": ""
+    },
+    {
+     "vendor": "防水工程(廠商未載)",
+     "work": "1F地坪防水保護(4人)",
+     "source": "TG轉送-Ling HuaWu(12/15出工數#5)",
+     "note": "廠商別不明,依規則不發問"
+    },
+    {
+     "vendor": "毅文(粗工)",
+     "work": "1F地坪防水備料、垃圾打包整理(1人,公司)",
+     "source": "TG轉送-Ling HuaWu(12/15出工數#6)",
+     "note": "12/14工作日誌#13回覆明日派工預告,與今日出工一致"
     }
    ]
   },
