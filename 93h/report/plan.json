@@ -8,6 +8,38 @@
    "actual": "",
    "note": "",
    "site_confirmed": false
+  },
+  {
+   "vendor": "廚具工程(廠商未載)",
+   "work": "廚具安裝(3人)",
+   "source": "TG轉送-Ling HuaWu(12/16出工數#1)",
+   "actual": "有,3人",
+   "note": "",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "鴻成(水電)",
+   "work": "衛浴安裝(5人)",
+   "source": "TG轉送-Ling HuaWu(12/16出工數#2)",
+   "actual": "有,5人",
+   "note": "",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "佶興南(木門)",
+   "work": "門片安裝(1人)",
+   "source": "TG轉送-Ling HuaWu(12/16出工數#3)",
+   "actual": "有,1人",
+   "note": "",
+   "site_confirmed": true
+  },
+  {
+   "vendor": "毅文(粗工)",
+   "work": "1F四周防水退場後水泥袋膠泥袋清理(1人,公司)",
+   "source": "TG轉送-Ling HuaWu(12/15工作日誌#10明日派工;12/16出工數#4)",
+   "actual": "有,1人(毅文/公司)",
+   "note": "12/15工作日誌#10回覆明日派工預告,與12/16出工數#4一致",
+   "site_confirmed": true
   }
  ],
  "remind": [
@@ -43,6 +75,30 @@
      "work": "B2F停車格劃線,12/16-12/17",
      "source": "12/2會議柏銘工作報告2.施工排程表",
      "note": ""
+    },
+    {
+     "vendor": "廚具工程(廠商未載)",
+     "work": "廚具安裝(3人)",
+     "source": "TG轉送-Ling HuaWu(12/16出工數#1)",
+     "note": ""
+    },
+    {
+     "vendor": "鴻成(水電)",
+     "work": "衛浴安裝(5人)",
+     "source": "TG轉送-Ling HuaWu(12/16出工數#2)",
+     "note": ""
+    },
+    {
+     "vendor": "佶興南(木門)",
+     "work": "門片安裝(1人)",
+     "source": "TG轉送-Ling HuaWu(12/16出工數#3)",
+     "note": ""
+    },
+    {
+     "vendor": "毅文(粗工)",
+     "work": "1F四周防水退場後水泥袋膠泥袋清理(1人,公司)",
+     "source": "TG轉送-Ling HuaWu(12/15工作日誌#10明日派工;12/16出工數#4)",
+     "note": "12/15工作日誌#10回覆明日派工預告,與12/16出工數#4一致"
     }
    ]
   },
